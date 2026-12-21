@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>Help - ER Wait Finder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header class="bar">
+            <h1>ER Wait Finder</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </nav>
+
+        <div id="main">
+            <div class="box">
+                <h2>How to use ER Wait Finder</h2>
+                <ol>
+                    <li><b>Read the colors.</b> Each dot on the map is an emergency room. The color shows how crowded it is.</li>
+                    <li><b>Find the nearest ER.</b> Click "Use my location" on the Home page. The list shows the 5 nearest ERs, least crowded first.</li>
+                    <li><b>Check how busy it usually is.</b> Click a hospital to see its last 24 hours and what is usual for this hour.</li>
+                    <li><b>Find a walk-in clinic.</b> If an ER is full, look at the walk-in clinics box on the Home page.</li>
+                </ol>
+            </div>
+
+            <div class="box" id="emergency">Emergency? Do not wait. Call 911.</div>
+        </div>
+
+        <div id="sidebar">
+            <div class="box">
+                <h2>Color key</h2>
+                <p><span class="dot green"></span> Green: under 80%, room available</p>
+                <p><span class="dot yellow"></span> Yellow: 80% to 100%, getting busy</p>
+                <p><span class="dot red"></span> Red: over 100%, over capacity</p>
+            </div>
+
+            <div class="box">
+                <h2>Common questions</h2>
+                <h3>How often does the data change?</h3>
+                <p>About every 15 minutes.</p>
+                <h3>Where does the history chart come from?</h3>
+                <p>When you click a hospital, we save its hourly history of the last 7 days, then show the last 24 hours.</p>
+                <h3>Does this tell me if I need care?</h3>
+                <p>No. It only shows how crowded the ERs are.</p>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+
+        <footer class="bar">
+            Not Medical Advice. This site shows crowding only. Call 911 in an Emergency.
+        </footer>
+    </body>
+</html>
